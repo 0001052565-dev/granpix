@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuração de Permissões</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Configuração de Permissões</h1>
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="permissoes.html">Permissões</a>
+                <a href="#" id="btnSair">Sair</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="permissao-card">
+            <h2>Tipo de Usuário: Gestor</h2>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Permitir uso em todas as áreas</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Modo privacidade automático</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Acesso a métricas e relatórios</label>
+            </div>
+            <button class="btn">Salvar Configurações</button>
+        </div>
+
+        <div class="permissao-card">
+            <h2>Tipo de Usuário: Colaborador</h2>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Restringir uso em áreas específicas</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Ativar modo privacidade em salas de reunião</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox"> Acesso a métricas</label>
+            </div>
+            <button class="btn">Salvar Configurações</button>
+        </div>
+
+        <div class="permissao-card">
+            <h2>Tipo de Usuário: Visitante</h2>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Acesso limitado a áreas públicas</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox" checked> Modo privacidade sempre ativo</label>
+            </div>
+            <div class="opcao">
+                <label><input type="checkbox" disabled> Acesso a métricas</label>
+            </div>
+            <button class="btn">Salvar Configurações</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Usuários - Portal de Gestão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Gestão de Usuários</h1>
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="permissoes.html">Permissões</a>
+                <a href="#" id="btnSair">Sair</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <button class="btn add-btn">Adicionar Usuário</button>
+
+        <table class="tabela-usuarios">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Tipo de Usuário</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Maria Souza</td>
+                    <td>Gestor</td>
+                    <td><span class="status ativo">Ativo</span></td>
+                    <td><button class="btn-small">Editar</button> <button class="btn-small excluir">Excluir</button></td>
+                </tr>
+                <tr>
+                    <td>João Silva</td>
+                    <td>Colaborador</td>
+                    <td><span class="status ativo">Ativo</span></td>
+                    <td><button class="btn-small">Editar</button> <button class="btn-small excluir">Excluir</button></td>
+                </tr>
+                <tr>
+                    <td>Ana Costa</td>
+                    <td>Visitante</td>
+                    <td><span class="status inativo">Inativo</span></td>
+                    <td><button class="btn-small">Editar</button> <button class="btn-small excluir">Excluir</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
